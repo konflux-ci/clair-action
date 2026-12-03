@@ -1,4 +1,4 @@
-ARG GO_VERSION=1.23
+ARG GO_VERSION=1.26
 
 # Build the app
 FROM quay.io/projectquay/golang:${GO_VERSION} AS build
