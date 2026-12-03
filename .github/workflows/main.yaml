@@ -19,7 +19,7 @@ jobs:
         go:
           - 'stable'
           - 'oldstable'
-    container: quay.io/projectquay/golang:1.23
+    container: quay.io/projectquay/golang:1.26
     steps:
       - name: Checkout
         uses: actions/checkout@v7
