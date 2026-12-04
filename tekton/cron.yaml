@@ -10,7 +10,7 @@ spec:
         spec:
           containers:
           - name: get-data
-            image: quay.io/projectquay/clair-action:v0.0.8
+            image: quay.io/konflux-ci/clair-action:v0.0.17
             command:
             - /bin/sh
             - -c
